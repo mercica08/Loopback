@@ -1,0 +1,20 @@
+# Build output
+target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Secrets: NEVER commit passwords. Copy application-local.properties.example to
+# application-local.properties and put your real database password there.
+src/main/resources/application-local.properties
+.env
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log

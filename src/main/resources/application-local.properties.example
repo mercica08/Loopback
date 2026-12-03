@@ -1,0 +1,8 @@
+# Copy this file to  application-local.properties  (same folder), then edit the values.
+# application-local.properties is git-ignored, so your password never reaches GitHub.
+
+spring.datasource.username=loopback_app
+spring.datasource.password=PUT_YOUR_loopback_app_PASSWORD_HERE
+
+# Any long random text (32+ characters). Changing it logs everybody out.
+loopback.jwt.secret=PUT_A_LONG_RANDOM_SECRET_HERE_AT_LEAST_32_CHARACTERS
